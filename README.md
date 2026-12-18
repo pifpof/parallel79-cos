@@ -1,3 +1,27 @@
+> ## This plugin is replaced by 10xVault
+>
+> AI Chief of Staff is no longer updated. Its successor, **10xVault**, keeps your vault and adds a cleaner layout, sources kept as they arrived, local history with undo, and the Chief of Staff as an optional persona.
+>
+> **If you installed AI Chief of Staff from this marketplace**, update it and install 10xVault from the same place:
+>
+> ```
+> /plugin marketplace update parallel79
+> /plugin install 10x-vault@parallel79
+> ```
+>
+> **New to both?** Add the new marketplace instead:
+>
+> ```
+> /plugin marketplace add Parallel79/10x-vault
+> /plugin install 10x-vault@parallel79
+> ```
+>
+> Your vault keeps working as it is. When you're ready, open it in Claude with 10xVault installed and run `/health-check`. It shows what will change and asks first. Then uninstall AI Chief of Staff (`/plugin uninstall ai-chief-of-staff@parallel79`) so the commands don't clash.
+>
+> What changed: the weekly `/review` command is gone (your old reviews are kept), and `/undo` is now `/undo-change`.
+
+---
+
 # Your AI Chief of Staff
 
 You've just hired a Chief of Staff. Not a chatbot you open when you need an answer — a system that knows your business, remembers your context, and works alongside you every day.

@@ -7,10 +7,22 @@
   },
   "plugins": [
     {
+      "name": "10x-vault",
+      "source": {
+        "source": "github",
+        "repo": "Parallel79/10x-vault"
+      },
+      "description": "Turns a folder on your computer into a memory your AI keeps for you. Replaces AI Chief of Staff; the Chief of Staff is now an optional persona.",
+      "author": {
+        "name": "Parallel79"
+      },
+      "license": "MIT"
+    },
+    {
       "name": "ai-chief-of-staff",
       "source": "./",
-      "description": "A personal AI Chief of Staff for executives. Maintains a structured knowledge base that compounds over time — knows your business, remembers context, and works alongside you every day.",
-      "version": "2.2.0",
+      "description": "Deprecated: replaced by 10xVault. Install 10x-vault@parallel79 and run /health-check in your vault to upgrade it.",
+      "version": "2.3.0",
       "author": {
         "name": "Shahed Khalili / Parallel79"
       },
